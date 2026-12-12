@@ -52,5 +52,5 @@ Practice: 1 D, 2 A, 3 B, 4 C, 5 D, 6 A, 7 B, 8 C, 9 D, 10 B, 11 C, 12 B, 13 A, 1
 
 ## Reflection
 - **What I learned:** I’ve learned that the app shows what the server offers, the model decides which tool to use, the app sends that request to the server, and the server returns the response. The model doesn't communicate with the server directly; the app handles that communication.
-- **What was hard and how I got past it:** Attach the note as resource.
+- **What was hard and how I got past it:** Attach the note as resource, then fix it with npx @modelcontextprotocol/inspector.
 - **What I will learn next on my own:** Chapter 18.1, 18.2, 18.3, 18.7 and 18.9 from agentfactory book.
